@@ -3,12 +3,12 @@ View the [source code](/Steve53/examples-java/blob/master/01-hello-world/HelloWo
 
 Compile and run:
 
-    javac hello-world.java
+    javac HelloWorld.java
     java HelloWorld
 
 Compile and run under the debugger:
 
-    javac -g hello-world.java
+    javac -g HelloWorld.java
     jdb HelloWorld
 
 Prints a Hello World message.
